@@ -1,0 +1,62 @@
+[
+  {
+    "id": "aave",
+    "symbol": "AAVE",
+    "name": "Aave",
+    "contract_address": "0xfc2921be7b2762f0e87039905d6019b0ff5978a8"
+  },
+  {
+    "id": "busd",
+    "symbol": "BUSD",
+    "name": "BUSD",
+    "contract_address": "0xc72e15551717923a7a7a162f4771de96c6e6f546"
+  },
+  {
+    "id": "dai",
+    "symbol": "DAI",
+    "name": "Dai",
+    "contract_address": "0xfa94da175be505b915187edc8ae2f62f4ccbf848"
+  },
+  {
+    "id": "gho",
+    "symbol": "GHO",
+    "name": "GHO",
+    "contract_address": "0xd9692f1748afee00face2da35242417dd05a8615"
+  },
+  {
+    "id": "link",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "contract_address": "0x231d45b53c905c3d6201318156bdc725c9c3b9b1"
+  },
+  {
+    "id": "ribtc",
+    "symbol": "riBTC",
+    "name": "Rootstock Token",
+    "contract_address": "0x1ce1c0c6f599154cbc6468a42c6adfb3ff27eefb"
+  },
+  {
+    "id": "usdc",
+    "symbol": "USDC",
+    "name": "USDC",
+    "contract_address": "0x02a3e7e0480b668bd46b42852c58363f93e3ba5c"
+  },
+  {
+    "id": "usdt",
+    "symbol": "USDT",
+    "name": "USDT",
+    "contract_address": "0xffd2ece82f7959ae184d10fe17865d27b4f0fb94"
+  },
+  {
+    "id": "wbtc",
+    "symbol": "WBTC",
+    "name": "Wrapped Bitcoin",
+    "contract_address": "0x5ea79f3190ff37418d42f9b2618688494dbd9693"
+  },
+  {
+    "id": "weth",
+    "symbol": "WETH",
+    "name": "Wrapped Ether",
+    "contract_address": "0x5300000000000000000000000000000000000004"
+  }
+]

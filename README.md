@@ -60,6 +60,7 @@ Currently, we maintain token lists for the following networks:
 - Polygon PoS (`polygon-pos-tokens.json`)
 - Binance Smart Chain (`binance-smart-chain-tokens.json`)
 - Base(`base-tokens.json`)
+- Scroll Sepolia (`scroll-sepolia-tokens.json`)
 
 Each blockchain-specific list contains verified tokens with the following information:
 
@@ -85,7 +86,7 @@ Token lists can be accessed using the following URL format:
 https://raw.githubusercontent.com/StabilityNexus/TokenList/main/<blockchain>-tokens.json
 ```
 
-Replace `<blockchain>` with the chain name (e.g., ethereum, polygon-pos, ethereum-classic, etc.)
+Replace `<blockchain>` with the chain name (e.g., ethereum, polygon-pos, ethereum-classic, scroll-sepolia, etc.)
 
 ---
 
